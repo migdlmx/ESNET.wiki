@@ -1,4 +1,4 @@
-# RMTP
+# RMTP - Real Time Messaging Protocol
 - [OBS Studio](https://obsproject.com/) - Free and open source software for video recording and live streaming.
   - [Resources](https://obsproject.com/forum/resources/)
 - Chaturbate
