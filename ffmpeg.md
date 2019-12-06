@@ -19,6 +19,7 @@ $ ffmpeg -f v4l2 -framerate 25 -video_size 640x480 -i /dev/video0 output.mp4
   - [Reliable China Video Hosting](https://www.dacast.com/video-hosting-china/)
   - [LinkedIn group](https://www.linkedin.com/groups/6629370)
 - [How to Encode Videos for YouTube, Facebook, Vimeo, twitch, and other Video Sharing Sites](https://trac.ffmpeg.org/wiki/Encode/YouTube)
+- [Streaming Your Desktop With Audio And Webcam Overlay In A Browser Using ffmpeg, crtmpserver And Flowplayer](https://www.howtoforge.com/streaming-your-desktop-with-audio-and-webcam-overlay-in-a-browser-using-ffmpeg-crtmpserver-and-flowplayer)
 - **[How to stream video from webcam to network with ffmpeg?](https://unix.stackexchange.com/questions/58687/how-to-stream-video-from-webcam-to-network-with-ffmpeg)**
 - **[Encoding for streaming sites](https://trac.ffmpeg.org/wiki/EncodingForStreamingSites) ...such as twitch.tv, ustream.tv, YouTube Live, and other **RTMP(E)** streaming providers.**
   - [H.264 Encoding guide](https://trac.ffmpeg.org/wiki/Encode/H.264)
