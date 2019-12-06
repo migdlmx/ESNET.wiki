@@ -13,6 +13,7 @@ $ ffmpeg -f v4l2 -framerate 25 -video_size 640x480 -i /dev/video0 output.mp4
 
 ## How-To Guides
 - [Streaming Guide](https://trac.ffmpeg.org/wiki/StreamingGuide)
+  - [Creating Multiple Outputs](https://trac.ffmpeg.org/wiki/Creating%20multiple%20outputs)
 - [Stream camera video and audio with FFmpeg](http://4youngpadawans.com/stream-camera-video-and-audio-with-ffmpeg/)
 - [How to Broadcast Live Stream using FFMPEG](https://www.dacast.com/blog/how-to-broadcast-live-stream-using-ffmpeg/) - repository pull and compilation also documented.
   - [Reliable China Video Hosting](https://www.dacast.com/video-hosting-china/)
