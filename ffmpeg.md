@@ -28,3 +28,4 @@ $ ffmpeg -f v4l2 -framerate 25 -video_size 640x480 -i /dev/video0 output.mp4
 - [FFMPEG to Youtube Live](https://stackoverflow.com/questions/43586435/ffmpeg-to-youtube-live)
 - [MJPEG stream from Webcam using FFServer and FFMpeg](https://gist.github.com/peterhellberg/ebfc72147c2009ee720aafe57ce9c141)
 - [Stream video to YouTube via ffmpeg **(stream_to_youtube.sh)**](https://gist.github.com/olasd/9841772)
+- [Streaming Your Desktop With Audio And Webcam Overlay In A Browser Using ffmpeg, crtmpserver And Flowplayer](https://www.howtoforge.com/streaming-your-desktop-with-audio-and-webcam-overlay-in-a-browser-using-ffmpeg-crtmpserver-and-flowplayer)
