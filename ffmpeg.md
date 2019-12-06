@@ -26,3 +26,4 @@ $ ffmpeg -f v4l2 -framerate 25 -video_size 640x480 -i /dev/video0 output.mp4
 - [Webcam streaming with ffmpeg](https://imil.net/blog/2018/05/12/MacBook-webcam-streaming-with-ffmpeg/)
 - [Going Live with FFMPEG](https://opensourceforu.com/2016/01/going-live-with-ffmpeg/)
 - [FFMPEG to Youtube Live](https://stackoverflow.com/questions/43586435/ffmpeg-to-youtube-live)
+- [MJPEG stream from Webcam using FFServer and FFMpeg](https://gist.github.com/peterhellberg/ebfc72147c2009ee720aafe57ce9c141)
