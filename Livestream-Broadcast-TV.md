@@ -3,6 +3,7 @@
   - [Resources](https://obsproject.com/forum/resources/)
 - Youtube
   - [Live dashboard](https://www.youtube.com/live_dashboard)
+  - [Create a live stream via webcam](https://support.google.com/youtube/answer/9228389?hl=en)
   - [Going Live with FFMPEG](https://opensourceforu.com/2016/01/going-live-with-ffmpeg/)
   - [How to broadcast any radio station to Youtube using FFmpeg](https://akhromieiev.com/tutorials/how-to-broadcast-any-radio-station-to-youtube-using-ffmpeg/)
 - Chaturbate
