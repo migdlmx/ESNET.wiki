@@ -1,6 +1,5 @@
-# FFMPEG
-## Quick commands
-### Display devices and options
+# Quick commands
+## Display devices and options
 ```
 $ v4l2-ctl --list-devices
 Integrated_Webcam_HD: Integrate (usb-0000:00:14.0-5):
@@ -29,13 +28,13 @@ $ v4l2-ctl -L
 
 $ v4l2-ctl -c power_line_frequency=2
 ```
-### Capture WebCam into MP4 file
+## Capture WebCam into MP4 file
 ```
 $ ffmpeg -f v4l2 -framerate 25 -video_size 640x480 -i /dev/video0 output.mp4
 ```
 
 
-## How-To Guides
+# How-To Guides
 - [Streaming Guide](https://trac.ffmpeg.org/wiki/StreamingGuide)
   - [Creating Multiple Outputs](https://trac.ffmpeg.org/wiki/Creating%20multiple%20outputs)
 - [Stream camera video and audio with FFmpeg](http://4youngpadawans.com/stream-camera-video-and-audio-with-ffmpeg/)
